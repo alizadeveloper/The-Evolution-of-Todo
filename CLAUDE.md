@@ -208,3 +208,14 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+
+- Python 3.11+ (001-inmemory-todo)
+- Python standard library only (no external dependencies for Phase I)
+
+## Recent Changes
+
+- 001-inmemory-todo: Added Python in-memory console application
+
+**Last updated**: 2025-12-28
